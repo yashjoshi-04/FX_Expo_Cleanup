@@ -4,7 +4,7 @@ Upload the exposure workbook, get back the same file with the Sheet3 uploader te
 
 ## Files
 - `app.py` – the Streamlit web page
-- `cleanup_logic.py` – the cleanup logic (same rules as the original notebook)
+- `fx_cleanup.ipynb` – the cleanup logic; the app runs its code cells directly
 - `requirements.txt` – libraries the app needs
 - `.gitignore` – stops Excel files from ever being uploaded to GitHub
 
@@ -23,7 +23,7 @@ Upload the exposure workbook, get back the same file with the Sheet3 uploader te
 4. Choose **Private** (recommended – see the note on confidentiality below).
 5. Leave "Add a README file" unticked and click **Create repository**.
 6. On the empty repo page click **uploading an existing file**.
-7. Drag in `app.py`, `cleanup_logic.py`, `requirements.txt`, `.gitignore` and this README.
+7. Drag in `app.py`, `fx_cleanup.ipynb`, `requirements.txt`, `.gitignore` and this README.
 8. Click **Commit changes**. Done – the code is now on GitHub.
 
 ### Part B – Streamlit Community Cloud (runs the app and gives you the link)
@@ -37,7 +37,7 @@ Upload the exposure workbook, get back the same file with the Sheet3 uploader te
 
 ### Part C – Updating the app later
 Open the file on GitHub → pencil icon → edit → **Commit changes**. The app redeploys by itself.
-To change the default Deal In ID permanently, edit `DEFAULT_DEAL_IN_ID` in `cleanup_logic.py`.
+To change the Deal In ID, edit `value=627080` in `fx_cleanup.ipynb`.
 
 ---
 
